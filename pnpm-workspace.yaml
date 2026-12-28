@@ -1,3 +1,4 @@
-auditConfig:
-  ignoreGhsas:
-    - GHSA-g3hv-75wg-m249
+overrides:
+  'typedoc@0.28.20>minimatch': 11.0.28
+patchedDependencies:
+  typedoc@0.28.20: patches/typedoc.patch
